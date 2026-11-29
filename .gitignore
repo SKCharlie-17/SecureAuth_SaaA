@@ -18,6 +18,3 @@ build/
 # OS
 .DS_Store
 Thumbs.db
-
-src/
-server/
