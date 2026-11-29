@@ -18,9 +18,6 @@ build/
 # OS
 .DS_Store
 Thumbs.db
-<<<<<<< HEAD
 
 #native
-src /
-=======
->>>>>>> 7c3dccfdfff48bff85492c94ca1244c3a0c354d6
+src/
